@@ -20,7 +20,7 @@ A RAG assistant for GDPR documents. It splits an uploaded PDF into chunks, store
 
 ### [RealEstate-Price-Prediction](https://github.com/Badr550/RealEstate-Price-Prediction)
 
-House price prediction from property data. Feature engineering, three regression models tracked in MLflow (best R2 0.987 with Gradient Boosting), an investment scoring model, a Streamlit valuation dashboard and Power BI market dashboards.
+House price prediction from property data. Feature engineering, three regression models tracked in MLflow (Gradient Boosting came out best in the notebook's split, R2 0.987), an investment scoring model, a Streamlit valuation dashboard and Power BI market dashboards.
 
 ### [AI-Powered-Interview-Assistant](https://github.com/Badr550/AI-Powered-Interview-Assistant)
 
