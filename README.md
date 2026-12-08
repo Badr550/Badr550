@@ -1,16 +1,33 @@
-## Hi there 👋
+# Badr Ahmed
 
-<!--
-**Badr550/Badr550** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Sc. Artificial Intelligence and Data Management student at Badr University in Assiut, graduating June 2027. I work on data science and AI projects: data analysis, machine learning models, RAG systems and dashboards.
 
-Here are some ideas to get you started:
+Location: Cairo, Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: notbadrahmed@gmail.com
+- LinkedIn: https://linkedin.com/in/badr-ahmed-13b864300
+- GitHub: https://github.com/Badr550
+
+## What I work with
+
+Python, SQL, pandas, scikit-learn, Power BI, LangChain/RAG
+
+## Featured projects
+
+### [PolicyPulse](https://github.com/Badr550/PolicyPulse)
+
+A RAG assistant for GDPR documents. It splits an uploaded PDF into chunks, stores the embeddings in ChromaDB, retrieves the closest passages, answers with Groq LLaMA 3.3 70B and runs a second pass that marks the answer VERIFIED or WARNING. Built with LangChain and Gradio.
+
+### [RealEstate-Price-Prediction](https://github.com/Badr550/RealEstate-Price-Prediction)
+
+House price prediction from property data. Feature engineering, three regression models tracked in MLflow (best R2 0.987 with Gradient Boosting), an investment scoring model, a Streamlit valuation dashboard and Power BI market dashboards.
+
+### [AI-Powered-Interview-Assistant](https://github.com/Badr550/AI-Powered-Interview-Assistant)
+
+Interview practice app that retrieves role-specific questions with FAISS, scores the answers, transcribes spoken answers with Whisper and shows feedback in a Streamlit interface.
+
+## Other repositories
+
+- [NN_Prj](https://github.com/Badr550/NN_Prj): California house price regression with a PyTorch MLP, comparing two learning rates.
+- [project_database](https://github.com/Badr550/project_database): a restaurant database in SQL, from ERD and 3NF normalisation to schema and analysis queries.
+- [wep_Store](https://github.com/Badr550/wep_Store): a gaming store landing page in HTML and CSS.
