@@ -28,6 +28,5 @@ Interview practice app that retrieves role-specific questions with FAISS, scores
 
 ## Other repositories
 
-- [NN_Prj](https://github.com/Badr550/NN_Prj): California house price regression with a PyTorch MLP, comparing two learning rates.
 - [project_database](https://github.com/Badr550/project_database): a restaurant database in SQL, from ERD and 3NF normalisation to schema and analysis queries.
 - [wep_Store](https://github.com/Badr550/wep_Store): a gaming store landing page in HTML and CSS.
